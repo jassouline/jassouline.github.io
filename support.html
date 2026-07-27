@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assistance — Asdoku</title>
+<meta name="description" content="Aide et assistance pour l'application Asdoku : règles du jeu, questions fréquentes et contact.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23295042'/><rect x='18' y='18' width='64' height='64' rx='27' fill='%23A0785A'/><ellipse cx='50' cy='51' rx='24' ry='20' fill='%23F7E8C9'/></svg>">
+<style>
+  :root {
+    --bg-top: #294036;
+    --bg-bottom: #14211c;
+    --card: #2b3d36;
+    --accent: #a1cf8c;
+    --text: #f4f6f4;
+    --subtle: #b3bcb6;
+    --line: rgba(255,255,255,.10);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0 20px 64px;
+    background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 55%) no-repeat;
+    background-color: var(--bg-bottom);
+    color: var(--text);
+    font-family: ui-rounded, "SF Pro Rounded", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    line-height: 1.65;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  header { text-align: center; padding: 56px 0 8px; }
+  header svg { width: 92px; height: 92px; }
+  h1 { font-size: 1.9rem; margin: 18px 0 6px; letter-spacing: -.02em; }
+  .tagline { color: var(--subtle); margin: 0; }
+  .contact-box {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 22px;
+    margin: 30px 0;
+    text-align: center;
+  }
+  .contact-box .label { color: var(--subtle); font-size: .95rem; margin: 0 0 6px; }
+  .contact-box a { font-size: 1.1rem; font-weight: 700; }
+  .delay { color: var(--subtle); font-size: .85rem; margin: 10px 0 0; }
+  h2 {
+    font-size: 1.15rem;
+    margin: 38px 0 14px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--line);
+  }
+  details {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 14px 18px;
+    margin: 10px 0;
+  }
+  summary { cursor: pointer; font-weight: 700; list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: "▸ "; color: var(--accent); }
+  details[open] summary::before { content: "▾ "; }
+  details p, details ul { margin: 12px 0 2px; }
+  ul { padding-left: 22px; }
+  li { margin: 5px 0; }
+  strong { color: #fff; }
+  a { color: var(--accent); text-decoration: none; border-bottom: 1px solid rgba(161,207,140,.4); }
+  a:hover { border-bottom-color: var(--accent); }
+  footer {
+    margin-top: 48px; padding-top: 20px;
+    border-top: 1px solid var(--line);
+    color: var(--subtle); font-size: .85rem; text-align: center;
+  }
+  @media (max-width: 480px) { h1 { font-size: 1.6rem; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <svg viewBox="0 0 100 100" role="img" aria-label="Mascotte paresseux d'Asdoku">
+      <rect x="10" y="10" width="80" height="80" rx="33.6" fill="#a0785a"/>
+      <ellipse cx="50" cy="51.6" rx="29.6" ry="25.6" fill="#f7e8c9"/>
+      <g fill="#4d3829">
+        <ellipse cx="35.6" cy="46" rx="10.8" ry="14.8" transform="rotate(-28.6 35.6 46)"/>
+        <ellipse cx="64.4" cy="46" rx="10.8" ry="14.8" transform="rotate(28.6 64.4 46)"/>
+      </g>
+      <circle cx="35.6" cy="46" r="4.96" fill="#fff"/>
+      <circle cx="64.4" cy="46" r="4.96" fill="#fff"/>
+      <circle cx="34.6" cy="46" r="2.4" fill="#4d3829"/>
+      <circle cx="65.4" cy="46" r="2.4" fill="#4d3829"/>
+      <ellipse cx="50" cy="62.8" rx="4.8" ry="3.4" fill="#4d3829"/>
+      <path d="M38.4 66.5 Q50 75.5 61.6 66.5" fill="none" stroke="#4d3829" stroke-width="2.4" stroke-linecap="round"/>
+    </svg>
+    <h1>Assistance — Asdoku</h1>
+    <p class="tagline">Une question, un souci, une idée ? Écris-nous.</p>
+  </header>
+
+  <div class="contact-box">
+    <p class="label">Nous contacter</p>
+    <a href="mailto:jordan&#46;assouline&#64;hotmail&#46;fr?subject=Asdoku%20%E2%80%94%20assistance">jordan&#46;assouline&#64;hotmail&#46;fr</a>
+    <p class="delay">Réponse sous quelques jours. Précise ton modèle d'iPhone et ta version d'iOS, ça aide beaucoup.</p>
+  </div>
+
+  <h2>Comment jouer</h2>
+  <p>
+    Place un paresseux 🦥 dans <strong>chaque région colorée</strong> — un seul par <strong>ligne</strong>,
+    un seul par <strong>colonne</strong>, et <strong>jamais deux côte à côte</strong> (diagonale comprise).
+    Chaque grille a une solution unique : tout se déduit, rien ne se devine.
+  </p>
+  <ul>
+    <li><strong>Tap</strong> sur une case : poser une croix (une note pour éliminer la case).</li>
+    <li><strong>Double-tap</strong> : poser un paresseux (un 2ᵉ double-tap le retire).</li>
+    <li><strong>Glisser</strong> le doigt : barrer plusieurs cases d'un coup.</li>
+  </ul>
+  <p>Le tutoriel complet est accessible à tout moment dans le jeu : <strong>Menu → Comment jouer</strong>.</p>
+
+  <h2>Questions fréquentes</h2>
+
+  <details>
+    <summary>Je suis bloqué sur un niveau</summary>
+    <p>
+      Appuie sur <strong>Indice</strong> en bas de l'écran : le jeu place pour toi un paresseux dont la position
+      est certaine. Tu peux aussi activer <strong>Auto-remplissage</strong> (en haut à gauche) pour que les croix
+      évidentes soient posées automatiquement à chaque paresseux placé.
+    </p>
+    <p>
+      Et rappelle-toi : une grille n'exige jamais de deviner. S'il te manque une information,
+      c'est qu'une déduction reste à faire ailleurs sur le plateau.
+    </p>
+  </details>
+
+  <details>
+    <summary>J'ai perdu ma progression</summary>
+    <p>
+      Asdoku n'utilise aucun compte : toute ta progression est enregistrée
+      <strong>uniquement sur ton appareil</strong>. Elle est donc perdue si tu désinstalles l'application,
+      et elle ne se transfère pas automatiquement vers un nouvel iPhone.
+    </p>
+    <p>
+      Si ta progression a disparu sans que tu aies désinstallé le jeu, écris-nous : c'est un bug et
+      nous voulons le corriger.
+    </p>
+  </details>
+
+  <details>
+    <summary>Comment désactiver les statistiques anonymes ?</summary>
+    <p>
+      Va dans <strong>Menu → Réglages → Stats anonymes</strong> et désactive l'interrupteur.
+      Cette option est <strong>désactivée par défaut</strong> : rien n'est envoyé tant que tu ne l'as pas
+      activée toi-même. Le détail de ce qui est transmis est décrit dans notre
+      <a href="./privacy.html">politique de confidentialité</a>.
+    </p>
+  </details>
+
+  <details>
+    <summary>Le jeu est-il payant ? Y a-t-il des publicités ?</summary>
+    <p>
+      Non et non. Asdoku ne contient <strong>aucune publicité</strong> et <strong>aucun achat intégré</strong>.
+      Il fonctionne <strong>entièrement hors ligne</strong>.
+    </p>
+  </details>
+
+  <details>
+    <summary>Je distingue mal les couleurs des régions</summary>
+    <p>
+      Active <strong>Menu → Réglages → Motifs (daltonien)</strong> : chaque région reçoit une forme distincte
+      en plus de sa couleur. Tu peux aussi changer de palette via <strong>Thème</strong> — 5 sont disponibles.
+    </p>
+  </details>
+
+  <details>
+    <summary>Le son ne fonctionne pas</summary>
+    <p>
+      Vérifie que <strong>Sons</strong> est activé dans <strong>Menu → Réglages</strong>, que le volume de
+      l'iPhone est monté, et que le <strong>mode Silencieux</strong> est désactivé.
+      La musique d'ambiance, elle, est une option séparée (<strong>Ambiance</strong>), désactivée par défaut.
+    </p>
+  </details>
+
+  <details>
+    <summary>Les classements ne s'affichent pas</summary>
+    <p>
+      Les classements passent par <strong>Game Center</strong>. Assure-toi d'être connecté :
+      <strong>Réglages iOS → Game Center</strong>. Si tu refuses la connexion, le reste du jeu
+      fonctionne normalement — seuls les classements sont indisponibles.
+    </p>
+  </details>
+
+  <details>
+    <summary>J'ai trouvé un bug / j'ai une idée</summary>
+    <p>
+      Écris-nous à <a href="mailto:jordan&#46;assouline&#64;hotmail&#46;fr?subject=Asdoku%20%E2%80%94%20bug">jordan&#46;assouline&#64;hotmail&#46;fr</a>.
+      Pour un bug, indique si possible : le numéro du niveau, ce que tu faisais, ton modèle d'iPhone
+      et ta version d'iOS. Une capture d'écran aide énormément.
+    </p>
+  </details>
+
+  <footer>
+    Asdoku 🦥 — <a href="./">Accueil</a> · <a href="./privacy.html">Confidentialité</a>
+  </footer>
+
+</div>
+</body>
+</html>
